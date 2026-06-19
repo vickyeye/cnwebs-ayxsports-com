@@ -1,2 +1,29 @@
-# cnwebs-ayxsports-com
-爱游戏 - https://cnwebs-ayxsports.com
+# 爱游戏 - cnwebs-ayxsports.com
+
+欢迎访问 **爱游戏** 官方网站 [cnwebs-ayxsports.com](https://cnwebs-ayxsports.com)。这是一个专注于提供游戏资讯、攻略分享与社区互动的平台，旨在为游戏爱好者打造便捷的线上交流空间。
+
+## 简介
+
+爱游戏是一个综合性的游戏信息站点，通过域名 [cnwebs-ayxsports.com](https://cnwebs-ayxsports.com) 即可直接访问。网站涵盖多种游戏类型的内容更新，包括热门手游、端游以及独立游戏的相关信息。无论是查找最新游戏动态，还是寻找资深玩家的经验分享，爱游戏都努力为用户提供有价值的参考。
+
+## 特点
+
+- **资讯更新**：定期发布游戏行业新闻、版本更新说明及活动预告，帮助用户掌握第一手动态。
+- **攻略指南**：收录由玩家社区贡献的实用攻略，涵盖关卡技巧、角色培养、装备搭配等常见需求。
+- **社区互动**：用户可通过网站内的评论与讨论区进行交流，分享游戏心得或提问求助。
+- **便捷访问**：直接输入 [cnwebs-ayxsports.com](https://cnwebs-ayxsports.com) 即可进入爱游戏主页，无需额外下载或注册即可浏览大部分内容。
+
+## 访问方式
+
+您可以通过以下方式访问爱游戏：
+
+- 直接在浏览器地址栏输入 [https://cnwebs-ayxsports.com](https://cnwebs-ayxsports.com)
+- 通过搜索引擎搜索“爱游戏”或“cnwebs-ayxsports.com”找到对应链接
+
+请注意确保网络连接正常，以获取最佳浏览体验。
+
+## 说明
+
+爱游戏致力于为用户提供真实、有用的游戏相关内容。网站内容均来自合法渠道或用户贡献，并会持续优化信息质量。如果您对网站有任何建议或反馈，欢迎通过站内联系方式与我们沟通。
+
+感谢您对爱游戏的支持，期待在 [cnwebs-ayxsports.com](https://cnwebs-ayxsports.com) 与您相遇！

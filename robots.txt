@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vickyeye.github.io/cnwebs-ayxsports-com/sitemap.xml
